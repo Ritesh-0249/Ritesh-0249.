@@ -1,4 +1,4 @@
-# Hi, I'm YOUR NAME
+# Hi, I'm Ritesh
 
 B.Tech CSE (AI-ML) student at K.R. Mangalam University.
 
